@@ -1,9 +1,5 @@
-import Shortener from "@/components/shortener";
+import ShortenForm from "@/components/shorten-form";
 
 export default function Home() {
-  return (
-    <main className="min-h-screen">
-      <Shortener />
-    </main>
-  );
+  return <ShortenForm />;
 }
